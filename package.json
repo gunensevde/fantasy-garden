@@ -1,0 +1,25 @@
+{
+  "name": "fantasy-garden",
+  "version": "1.0.0",
+  "description": "A magical HTML5 web game where players grow fantasy plants and magical flowers",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "game",
+    "html5",
+    "phaser",
+    "fantasy",
+    "garden",
+    "children"
+  ],
+  "author": "Fantasy Garden Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/fantasy-garden.git"
+  }
+}
+

@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #e0d5f7 0%, #d4f1f4 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 10px;
+}
+
+#game-container {
+    width: 100%;
+    max-width: 1000px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+canvas {
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(180deg, #87ceeb 0%, #e0f6ff 100%);
+}
+
+/* Responsive tasarım */
+@media (max-width: 768px) {
+    body {
+        padding: 5px;
+    }
+    
+    canvas {
+        border-radius: 10px;
+    }
+}
+
